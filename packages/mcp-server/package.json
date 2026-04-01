@@ -1,5 +1,5 @@
 {
-  "name": "inspector-jake-mcp",
+  "name": "@iflow-mcp/inspectorjake-inspectorjake",
   "version": "1.0.10",
   "description": "MCP server for Inspector Jake - inspect web pages via Chrome DevTools",
   "keywords": [
@@ -28,7 +28,7 @@
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "inspector-jake-mcp": "dist/index.js"
+    "iflow-mcp-inspectorjake-inspectorjake": "dist/index.js"
   },
   "scripts": {
     "build": "tsup",
